@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36109.1 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "otomasyon3", "otomasyon3\otomasyon3.csproj", "{338F9B4D-DC4F-4B61-8601-626A9E231826}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{338F9B4D-DC4F-4B61-8601-626A9E231826}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{338F9B4D-DC4F-4B61-8601-626A9E231826}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{338F9B4D-DC4F-4B61-8601-626A9E231826}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{338F9B4D-DC4F-4B61-8601-626A9E231826}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {7D7B0555-0B81-4504-9B61-FA14B491ED1C}
+	EndGlobalSection
+EndGlobal

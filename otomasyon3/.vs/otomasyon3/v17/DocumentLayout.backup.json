@@ -1,0 +1,417 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Melike\\source\\repos\\otomasyon3\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{338F9B4D-DC4F-4B61-8601-626A9E231826}|otomasyon3\\otomasyon3.csproj|C:\\Users\\Melike\\source\\repos\\otomasyon3\\otomasyon3\\memberform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{338F9B4D-DC4F-4B61-8601-626A9E231826}|otomasyon3\\otomasyon3.csproj|solutionrelative:otomasyon3\\memberform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{338F9B4D-DC4F-4B61-8601-626A9E231826}|otomasyon3\\otomasyon3.csproj|C:\\Users\\Melike\\source\\repos\\otomasyon3\\otomasyon3\\memberform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{338F9B4D-DC4F-4B61-8601-626A9E231826}|otomasyon3\\otomasyon3.csproj|solutionrelative:otomasyon3\\memberform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{338F9B4D-DC4F-4B61-8601-626A9E231826}|otomasyon3\\otomasyon3.csproj|C:\\Users\\Melike\\source\\repos\\otomasyon3\\otomasyon3\\member.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{338F9B4D-DC4F-4B61-8601-626A9E231826}|otomasyon3\\otomasyon3.csproj|solutionrelative:otomasyon3\\member.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{338F9B4D-DC4F-4B61-8601-626A9E231826}|otomasyon3\\otomasyon3.csproj|C:\\Users\\Melike\\source\\repos\\otomasyon3\\otomasyon3\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{338F9B4D-DC4F-4B61-8601-626A9E231826}|otomasyon3\\otomasyon3.csproj|solutionrelative:otomasyon3\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{338F9B4D-DC4F-4B61-8601-626A9E231826}|otomasyon3\\otomasyon3.csproj|c:\\users\\melike\\source\\repos\\otomasyon3\\otomasyon3\\icrud.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{338F9B4D-DC4F-4B61-8601-626A9E231826}|otomasyon3\\otomasyon3.csproj|solutionrelative:otomasyon3\\icrud.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{338F9B4D-DC4F-4B61-8601-626A9E231826}|otomasyon3\\otomasyon3.csproj|C:\\Users\\Melike\\source\\repos\\otomasyon3\\otomasyon3\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{338F9B4D-DC4F-4B61-8601-626A9E231826}|otomasyon3\\otomasyon3.csproj|solutionrelative:otomasyon3\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{338F9B4D-DC4F-4B61-8601-626A9E231826}|otomasyon3\\otomasyon3.csproj|C:\\Users\\Melike\\source\\repos\\otomasyon3\\otomasyon3\\booksform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{338F9B4D-DC4F-4B61-8601-626A9E231826}|otomasyon3\\otomasyon3.csproj|solutionrelative:otomasyon3\\booksform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{338F9B4D-DC4F-4B61-8601-626A9E231826}|otomasyon3\\otomasyon3.csproj|C:\\Users\\Melike\\source\\repos\\otomasyon3\\otomasyon3\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{338F9B4D-DC4F-4B61-8601-626A9E231826}|otomasyon3\\otomasyon3.csproj|solutionrelative:otomasyon3\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{338F9B4D-DC4F-4B61-8601-626A9E231826}|otomasyon3\\otomasyon3.csproj|C:\\Users\\Melike\\source\\repos\\otomasyon3\\otomasyon3\\extrareportform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{338F9B4D-DC4F-4B61-8601-626A9E231826}|otomasyon3\\otomasyon3.csproj|solutionrelative:otomasyon3\\extrareportform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{338F9B4D-DC4F-4B61-8601-626A9E231826}|otomasyon3\\otomasyon3.csproj|C:\\Users\\Melike\\source\\repos\\otomasyon3\\otomasyon3\\reportform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{338F9B4D-DC4F-4B61-8601-626A9E231826}|otomasyon3\\otomasyon3.csproj|solutionrelative:otomasyon3\\reportform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{338F9B4D-DC4F-4B61-8601-626A9E231826}|otomasyon3\\otomasyon3.csproj|C:\\Users\\Melike\\source\\repos\\otomasyon3\\otomasyon3\\borrowform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{338F9B4D-DC4F-4B61-8601-626A9E231826}|otomasyon3\\otomasyon3.csproj|solutionrelative:otomasyon3\\borrowform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{338F9B4D-DC4F-4B61-8601-626A9E231826}|otomasyon3\\otomasyon3.csproj|C:\\Users\\Melike\\source\\repos\\otomasyon3\\otomasyon3\\booksform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{338F9B4D-DC4F-4B61-8601-626A9E231826}|otomasyon3\\otomasyon3.csproj|solutionrelative:otomasyon3\\booksform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{338F9B4D-DC4F-4B61-8601-626A9E231826}|otomasyon3\\otomasyon3.csproj|C:\\Users\\Melike\\source\\repos\\otomasyon3\\otomasyon3\\mainmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{338F9B4D-DC4F-4B61-8601-626A9E231826}|otomasyon3\\otomasyon3.csproj|solutionrelative:otomasyon3\\mainmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{338F9B4D-DC4F-4B61-8601-626A9E231826}|otomasyon3\\otomasyon3.csproj|C:\\Users\\Melike\\source\\repos\\otomasyon3\\otomasyon3\\mainmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{338F9B4D-DC4F-4B61-8601-626A9E231826}|otomasyon3\\otomasyon3.csproj|solutionrelative:otomasyon3\\mainmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{338F9B4D-DC4F-4B61-8601-626A9E231826}|otomasyon3\\otomasyon3.csproj|c:\\users\\melike\\source\\repos\\otomasyon3\\otomasyon3\\mainmenu.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{338F9B4D-DC4F-4B61-8601-626A9E231826}|otomasyon3\\otomasyon3.csproj|solutionrelative:otomasyon3\\mainmenu.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{338F9B4D-DC4F-4B61-8601-626A9E231826}|otomasyon3\\otomasyon3.csproj|C:\\Users\\Melike\\source\\repos\\otomasyon3\\otomasyon3\\reportform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{338F9B4D-DC4F-4B61-8601-626A9E231826}|otomasyon3\\otomasyon3.csproj|solutionrelative:otomasyon3\\reportform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{338F9B4D-DC4F-4B61-8601-626A9E231826}|otomasyon3\\otomasyon3.csproj|c:\\users\\melike\\source\\repos\\otomasyon3\\otomasyon3\\extrareportform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{338F9B4D-DC4F-4B61-8601-626A9E231826}|otomasyon3\\otomasyon3.csproj|solutionrelative:otomasyon3\\extrareportform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{338F9B4D-DC4F-4B61-8601-626A9E231826}|otomasyon3\\otomasyon3.csproj|C:\\Users\\Melike\\source\\repos\\otomasyon3\\otomasyon3\\borrowform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{338F9B4D-DC4F-4B61-8601-626A9E231826}|otomasyon3\\otomasyon3.csproj|solutionrelative:otomasyon3\\borrowform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{338F9B4D-DC4F-4B61-8601-626A9E231826}|otomasyon3\\otomasyon3.csproj|C:\\Users\\Melike\\source\\repos\\otomasyon3\\otomasyon3\\borrow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{338F9B4D-DC4F-4B61-8601-626A9E231826}|otomasyon3\\otomasyon3.csproj|solutionrelative:otomasyon3\\borrow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{338F9B4D-DC4F-4B61-8601-626A9E231826}|otomasyon3\\otomasyon3.csproj|C:\\Users\\Melike\\source\\repos\\otomasyon3\\otomasyon3\\loginlog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{338F9B4D-DC4F-4B61-8601-626A9E231826}|otomasyon3\\otomasyon3.csproj|solutionrelative:otomasyon3\\loginlog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{338F9B4D-DC4F-4B61-8601-626A9E231826}|otomasyon3\\otomasyon3.csproj|C:\\Users\\Melike\\source\\repos\\otomasyon3\\otomasyon3\\borrowform.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{338F9B4D-DC4F-4B61-8601-626A9E231826}|otomasyon3\\otomasyon3.csproj|solutionrelative:otomasyon3\\borrowform.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{338F9B4D-DC4F-4B61-8601-626A9E231826}|otomasyon3\\otomasyon3.csproj|C:\\Users\\Melike\\source\\repos\\otomasyon3\\otomasyon3\\show.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{338F9B4D-DC4F-4B61-8601-626A9E231826}|otomasyon3\\otomasyon3.csproj|solutionrelative:otomasyon3\\show.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{338F9B4D-DC4F-4B61-8601-626A9E231826}|otomasyon3\\otomasyon3.csproj|C:\\Users\\Melike\\source\\repos\\otomasyon3\\otomasyon3\\anasayfa.snf||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{338F9B4D-DC4F-4B61-8601-626A9E231826}|otomasyon3\\otomasyon3.csproj|solutionrelative:otomasyon3\\anasayfa.snf||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{338F9B4D-DC4F-4B61-8601-626A9E231826}|otomasyon3\\otomasyon3.csproj|C:\\Users\\Melike\\source\\repos\\otomasyon3\\otomasyon3\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{338F9B4D-DC4F-4B61-8601-626A9E231826}|otomasyon3\\otomasyon3.csproj|solutionrelative:otomasyon3\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "MainMenu.cs",
+              "DocumentMoniker": "C:\\Users\\Melike\\source\\repos\\otomasyon3\\otomasyon3\\MainMenu.cs",
+              "RelativeDocumentMoniker": "otomasyon3\\MainMenu.cs",
+              "ToolTip": "C:\\Users\\Melike\\source\\repos\\otomasyon3\\otomasyon3\\MainMenu.cs",
+              "RelativeToolTip": "otomasyon3\\MainMenu.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAAADEAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T14:49:18.374Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ICrud.cs",
+              "DocumentMoniker": "C:\\Users\\Melike\\source\\repos\\otomasyon3\\otomasyon3\\ICrud.cs",
+              "RelativeDocumentMoniker": "otomasyon3\\ICrud.cs",
+              "ToolTip": "C:\\Users\\Melike\\source\\repos\\otomasyon3\\otomasyon3\\ICrud.cs",
+              "RelativeToolTip": "otomasyon3\\ICrud.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T12:28:30.426Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form1.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\Melike\\source\\repos\\otomasyon3\\otomasyon3\\Form1.cs",
+              "RelativeDocumentMoniker": "otomasyon3\\Form1.cs",
+              "ToolTip": "C:\\Users\\Melike\\source\\repos\\otomasyon3\\otomasyon3\\Form1.cs [Tasar\u0131m]",
+              "RelativeToolTip": "otomasyon3\\Form1.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T14:28:43.557Z",
+              "EditorCaption": " [Tasar\u0131m]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MemberForm.cs",
+              "DocumentMoniker": "C:\\Users\\Melike\\source\\repos\\otomasyon3\\otomasyon3\\MemberForm.cs",
+              "RelativeDocumentMoniker": "otomasyon3\\MemberForm.cs",
+              "ToolTip": "C:\\Users\\Melike\\source\\repos\\otomasyon3\\otomasyon3\\MemberForm.cs",
+              "RelativeToolTip": "otomasyon3\\MemberForm.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAADMAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T15:13:14.297Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Member.cs",
+              "DocumentMoniker": "C:\\Users\\Melike\\source\\repos\\otomasyon3\\otomasyon3\\Member.cs",
+              "RelativeDocumentMoniker": "otomasyon3\\Member.cs",
+              "ToolTip": "C:\\Users\\Melike\\source\\repos\\otomasyon3\\otomasyon3\\Member.cs",
+              "RelativeToolTip": "otomasyon3\\Member.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T15:15:13.156Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MemberForm.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\Melike\\source\\repos\\otomasyon3\\otomasyon3\\MemberForm.cs",
+              "RelativeDocumentMoniker": "otomasyon3\\MemberForm.cs",
+              "ToolTip": "C:\\Users\\Melike\\source\\repos\\otomasyon3\\otomasyon3\\MemberForm.cs [Tasar\u0131m]",
+              "RelativeToolTip": "otomasyon3\\MemberForm.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T15:13:08.055Z",
+              "EditorCaption": " [Tasar\u0131m]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\Melike\\source\\repos\\otomasyon3\\otomasyon3\\Form1.cs",
+              "RelativeDocumentMoniker": "otomasyon3\\Form1.cs",
+              "ToolTip": "C:\\Users\\Melike\\source\\repos\\otomasyon3\\otomasyon3\\Form1.cs",
+              "RelativeToolTip": "otomasyon3\\Form1.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAAAC0AAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T16:01:02.245Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "BooksForm.cs",
+              "DocumentMoniker": "C:\\Users\\Melike\\source\\repos\\otomasyon3\\otomasyon3\\BooksForm.cs",
+              "RelativeDocumentMoniker": "otomasyon3\\BooksForm.cs",
+              "ToolTip": "C:\\Users\\Melike\\source\\repos\\otomasyon3\\otomasyon3\\BooksForm.cs",
+              "RelativeToolTip": "otomasyon3\\BooksForm.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAAACQAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T14:54:06.203Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Book.cs",
+              "DocumentMoniker": "C:\\Users\\Melike\\source\\repos\\otomasyon3\\otomasyon3\\Book.cs",
+              "RelativeDocumentMoniker": "otomasyon3\\Book.cs",
+              "ToolTip": "C:\\Users\\Melike\\source\\repos\\otomasyon3\\otomasyon3\\Book.cs",
+              "RelativeToolTip": "otomasyon3\\Book.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T15:08:58.401Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "BorrowForm.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\Melike\\source\\repos\\otomasyon3\\otomasyon3\\BorrowForm.cs",
+              "RelativeDocumentMoniker": "otomasyon3\\BorrowForm.cs",
+              "ToolTip": "C:\\Users\\Melike\\source\\repos\\otomasyon3\\otomasyon3\\BorrowForm.cs [Tasar\u0131m]",
+              "RelativeToolTip": "otomasyon3\\BorrowForm.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T13:58:01.458Z",
+              "EditorCaption": " [Tasar\u0131m]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ExtraReportForm.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\Melike\\source\\repos\\otomasyon3\\otomasyon3\\ExtraReportForm.cs",
+              "RelativeDocumentMoniker": "otomasyon3\\ExtraReportForm.cs",
+              "ToolTip": "C:\\Users\\Melike\\source\\repos\\otomasyon3\\otomasyon3\\ExtraReportForm.cs [Tasar\u0131m]",
+              "RelativeToolTip": "otomasyon3\\ExtraReportForm.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T16:42:16.975Z",
+              "EditorCaption": " [Tasar\u0131m]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ReportForm.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\Melike\\source\\repos\\otomasyon3\\otomasyon3\\ReportForm.cs",
+              "RelativeDocumentMoniker": "otomasyon3\\ReportForm.cs",
+              "ToolTip": "C:\\Users\\Melike\\source\\repos\\otomasyon3\\otomasyon3\\ReportForm.cs [Tasar\u0131m]",
+              "RelativeToolTip": "otomasyon3\\ReportForm.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T14:12:36.031Z",
+              "EditorCaption": " [Tasar\u0131m]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "BooksForm.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\Melike\\source\\repos\\otomasyon3\\otomasyon3\\BooksForm.cs",
+              "RelativeDocumentMoniker": "otomasyon3\\BooksForm.cs",
+              "ToolTip": "C:\\Users\\Melike\\source\\repos\\otomasyon3\\otomasyon3\\BooksForm.cs [Tasar\u0131m]",
+              "RelativeToolTip": "otomasyon3\\BooksForm.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T16:57:13.169Z",
+              "EditorCaption": " [Tasar\u0131m]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "MainMenu.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\Melike\\source\\repos\\otomasyon3\\otomasyon3\\MainMenu.cs",
+              "RelativeDocumentMoniker": "otomasyon3\\MainMenu.cs",
+              "ToolTip": "C:\\Users\\Melike\\source\\repos\\otomasyon3\\otomasyon3\\MainMenu.cs [Tasar\u0131m]",
+              "RelativeToolTip": "otomasyon3\\MainMenu.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T14:41:18.35Z",
+              "EditorCaption": " [Tasar\u0131m]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "MainMenu.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Melike\\source\\repos\\otomasyon3\\otomasyon3\\MainMenu.Designer.cs",
+              "RelativeDocumentMoniker": "otomasyon3\\MainMenu.Designer.cs",
+              "ToolTip": "C:\\Users\\Melike\\source\\repos\\otomasyon3\\otomasyon3\\MainMenu.Designer.cs",
+              "RelativeToolTip": "otomasyon3\\MainMenu.Designer.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAYwFcAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T11:09:27.236Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ReportForm.cs",
+              "DocumentMoniker": "C:\\Users\\Melike\\source\\repos\\otomasyon3\\otomasyon3\\ReportForm.cs",
+              "RelativeDocumentMoniker": "otomasyon3\\ReportForm.cs",
+              "ToolTip": "C:\\Users\\Melike\\source\\repos\\otomasyon3\\otomasyon3\\ReportForm.cs",
+              "RelativeToolTip": "otomasyon3\\ReportForm.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAArwB4AAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T14:17:29.982Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ExtraReportForm.cs",
+              "DocumentMoniker": "C:\\Users\\Melike\\source\\repos\\otomasyon3\\otomasyon3\\ExtraReportForm.cs",
+              "RelativeDocumentMoniker": "otomasyon3\\ExtraReportForm.cs",
+              "ToolTip": "C:\\Users\\Melike\\source\\repos\\otomasyon3\\otomasyon3\\ExtraReportForm.cs",
+              "RelativeToolTip": "otomasyon3\\ExtraReportForm.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAjwCAAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T16:42:23.935Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "BorrowForm.cs",
+              "DocumentMoniker": "C:\\Users\\Melike\\source\\repos\\otomasyon3\\otomasyon3\\BorrowForm.cs",
+              "RelativeDocumentMoniker": "otomasyon3\\BorrowForm.cs",
+              "ToolTip": "C:\\Users\\Melike\\source\\repos\\otomasyon3\\otomasyon3\\BorrowForm.cs",
+              "RelativeToolTip": "otomasyon3\\BorrowForm.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAjwCEAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T14:06:19.081Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Borrow.cs",
+              "DocumentMoniker": "C:\\Users\\Melike\\source\\repos\\otomasyon3\\otomasyon3\\Borrow.cs",
+              "RelativeDocumentMoniker": "otomasyon3\\Borrow.cs",
+              "ToolTip": "C:\\Users\\Melike\\source\\repos\\otomasyon3\\otomasyon3\\Borrow.cs",
+              "RelativeToolTip": "otomasyon3\\Borrow.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T15:18:53.26Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "LoginLog.cs",
+              "DocumentMoniker": "C:\\Users\\Melike\\source\\repos\\otomasyon3\\otomasyon3\\LoginLog.cs",
+              "RelativeDocumentMoniker": "otomasyon3\\LoginLog.cs",
+              "ToolTip": "C:\\Users\\Melike\\source\\repos\\otomasyon3\\otomasyon3\\LoginLog.cs",
+              "RelativeToolTip": "otomasyon3\\LoginLog.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T15:35:50.433Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "BorrowForm.resx",
+              "DocumentMoniker": "C:\\Users\\Melike\\source\\repos\\otomasyon3\\otomasyon3\\BorrowForm.resx",
+              "RelativeDocumentMoniker": "otomasyon3\\BorrowForm.resx",
+              "ToolTip": "C:\\Users\\Melike\\source\\repos\\otomasyon3\\otomasyon3\\BorrowForm.resx",
+              "RelativeToolTip": "otomasyon3\\BorrowForm.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2025-12-14T14:20:16.494Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "show.cs",
+              "DocumentMoniker": "C:\\Users\\Melike\\source\\repos\\otomasyon3\\otomasyon3\\show.cs",
+              "RelativeDocumentMoniker": "otomasyon3\\show.cs",
+              "ToolTip": "C:\\Users\\Melike\\source\\repos\\otomasyon3\\otomasyon3\\show.cs",
+              "RelativeToolTip": "otomasyon3\\show.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAewBIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T15:45:55.657Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Melike\\source\\repos\\otomasyon3\\otomasyon3\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "otomasyon3\\Form1.Designer.cs",
+              "ToolTip": "C:\\Users\\Melike\\source\\repos\\otomasyon3\\otomasyon3\\Form1.Designer.cs",
+              "RelativeToolTip": "otomasyon3\\Form1.Designer.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAwwDAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T12:58:56.806Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "anasayfa.snf",
+              "DocumentMoniker": "C:\\Users\\Melike\\source\\repos\\otomasyon3\\otomasyon3\\anasayfa.snf",
+              "RelativeDocumentMoniker": "otomasyon3\\anasayfa.snf",
+              "ToolTip": "C:\\Users\\Melike\\source\\repos\\otomasyon3\\otomasyon3\\anasayfa.snf",
+              "RelativeToolTip": "otomasyon3\\anasayfa.snf",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-12-12T16:47:06.86Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
